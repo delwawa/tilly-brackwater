@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://delwawa.github.io/tilly-brackwater/sitemap.xml
